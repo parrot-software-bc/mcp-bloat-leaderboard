@@ -28,7 +28,7 @@ It is a fixed cost every conversation pays up front, and it recurs on each turn 
 
 \* Representative pricing: standard tier, $2.00/M input and $0.10/M cached (Claude Sonnet 5.5 & gpt-6.2-sol). Per 1,000 turns, input tokens only; cached = 1 uncached turn + 999 cache hits. All four vendors are in the pricing breakdown below.
 
-> **Want your MCP server benchmarked in next week's pull, or want to cut this turn-1 schema tax without rewriting your tools?** Open an issue with your repo URL, or test your stack with Polydyno at [polycracker.dev](https://polycracker.dev).
+> **Want your MCP server benchmarked in next week's pull, or want to cut this turn-1 schema tax without rewriting your tools?** [Submit your MCP repo here](https://github.com/parrot-software-bc/mcp-bloat-leaderboard/issues/new?title=Benchmark+Request:+&body=GitHub+Repo+URL:), or test your stack with Polydyno at [polycracker.dev](https://polycracker.dev).
 
 <details>
 <summary>Full Multi-Vendor Pricing Breakdown (Sonnet 5.5, gpt-6.2-sol, Gemini 4 Neon, grok-4.7)</summary>
